@@ -6,7 +6,7 @@ A Next.js + TypeScript app that turns a country or regional briefing into practi
 2. **Priorities.** Review the three suggested priorities. You can edit, remove, add and approve them. Only approved priorities move on to the next step.
 3. **Recommendations.** A real LLM call is streamed into the page as Markdown. You can stop it, retry it, copy the answer, or ask follow-up questions.
 
-> **Recording:** _link to the screen recording goes here._
+> **Recording:** [watch the demo on Google Drive](https://drive.google.com/file/d/1qwZp3KFOD8xSvoR4mVTeZr6tExY7ZrYR/view?usp=drive_link)
 
 ---
 
@@ -81,7 +81,7 @@ curl -N -X POST http://localhost:3000/api/analyze \
 | Server-side adapter that can later point to Azure | `LLMProvider` interface in `src/lib/ai/provider.ts`, selected in `src/lib/ai/index.ts` |
 | Reliable streaming: split chunks, UTF-8, stale runs, stop/retry | `src/lib/streaming/`, `src/hooks/`, `src/lib/workflow/reducer.ts` |
 | Tests | `src/tests/` (100 tests) |
-| README, `.env.example`, recording | this file, `.env.example`, link at the top |
+| README, `.env.example`, recording | this file, `.env.example`, [recording](https://drive.google.com/file/d/1qwZp3KFOD8xSvoR4mVTeZr6tExY7ZrYR/view?usp=drive_link) |
 
 ---
 
